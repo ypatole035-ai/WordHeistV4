@@ -1,0 +1,127 @@
+@import url('https://fonts.googleapis.com/css2?family=VT323&family=Share+Tech+Mono&display=swap');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  background: #000;
+  color: #e0e0e0;
+  font-family: 'VT323', monospace;
+  overflow-x: hidden;
+  /* Prevent rubber-band scroll on iOS */
+  overscroll-behavior: none;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.15); border-radius: 2px; }
+
+/* ── KEYFRAMES ─────────────────────────────────── */
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+
+@keyframes wrongFlash {
+  0%   { opacity: 0; }
+  20%  { opacity: 1; }
+  100% { opacity: 0; }
+}
+
+@keyframes wrongShake {
+  0%, 100% { transform: translateX(0); }
+  15%       { transform: translateX(-6px); }
+  30%       { transform: translateX(6px); }
+  45%       { transform: translateX(-4px); }
+  60%       { transform: translateX(4px); }
+  75%       { transform: translateX(-2px); }
+}
+
+@keyframes solvedGlow {
+  0%   { text-shadow: 0 0 20px #00ff88, 0 0 40px rgba(0,255,136,0.4); }
+  100% { text-shadow: 0 0 35px #00ff88, 0 0 70px rgba(0,255,136,0.7); }
+}
+
+@keyframes confettiFall {
+  0%   { transform: translateY(0) rotate(0deg); opacity: 1; }
+  100% { transform: translateY(100vh) rotate(720deg); opacity: 0; }
+}
+
+@keyframes winGlow {
+  0%   { text-shadow: 0 0 20px var(--pc, #00ffcc), 0 0 40px rgba(0,255,204,0.6); }
+  100% { text-shadow: 0 0 40px var(--pc, #00ffcc), 0 0 80px rgba(0,255,204,0.8); }
+}
+
+@keyframes alarmFlash {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.35; }
+}
+
+@keyframes alarmBorder {
+  0%, 100% { opacity: 0.7; }
+  50%       { opacity: 0.1; }
+}
+
+@keyframes activePulse {
+  0%, 100% { box-shadow: 0 0 6px rgba(0,255,204,0.15); }
+  50%       { box-shadow: 0 0 14px rgba(0,255,204,0.35); }
+}
+
+@keyframes lockFlicker {
+  0%, 90%, 100% { opacity: 1; }
+  92%            { opacity: 0.4; }
+  94%            { opacity: 1; }
+  96%            { opacity: 0.6; }
+}
+
+@keyframes securityPulse {
+  0%   { transform: scaleX(1); }
+  50%  { transform: scaleX(1.08); }
+  100% { transform: scaleX(1); }
+}
+
+@keyframes slideShimmer {
+  0%   { transform: translateX(-100%); }
+  100% { transform: translateX(200%); }
+}
+
+@keyframes timerPulse {
+  0%   { opacity: 1; }
+  100% { opacity: 0.45; }
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(16px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes scanline {
+  0%   { transform: translateY(-100%); }
+  100% { transform: translateY(100vh); }
+}
+
+/* ── UTILITY ───────────────────────────────────── */
+
+button:focus-visible {
+  outline: 1px solid rgba(255,255,255,0.4);
+  outline-offset: 2px;
+}
+
+input:focus-visible {
+  outline: none;
+}
+
+/* Prevent input zoom on iOS */
+input[type="text"] {
+  font-size: 16px;
+}
