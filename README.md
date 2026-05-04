@@ -10,7 +10,7 @@ It's a word game — but it doesn't feel like one.
 
 ## Play Now
 
-🌐 **[Play in Browser — No install needed](https://ypatole035-ai.github.io/Word-Heist-V3/)**
+🌐 **[Play in Browser — No install needed](https://DeVenLucaz.github.io/Word-Heist-V3/)**
 
 Works on any mobile browser. Open and play instantly.
 
@@ -52,14 +52,14 @@ The pressure isn't just the timer. It's the security bar creeping up every time 
 
 | Game | Play |
 |---|---|
-| 💣 MINEPATH V1 — Minesweeper survival | [Play](https://ypatole035-ai.github.io/minepath/) / [Download APK](https://github.com/ypatole035-ai/minepath/releases/latest/download/MINEPATH_V1.apk) |
-| 💣 MINEPATH V5 — Full Android game | [Download APK](https://github.com/ypatole035-ai/MinepathV5/releases/latest/download/MINEPATH.apk) |
+| 💣 MINEPATH V1 — Minesweeper survival | [Play](https://DeVenLucaz.github.io/minepath/) / [Download APK](https://github.com/DeVenLucaz/minepath/releases/latest/download/MINEPATH_V1.apk) |
+| 💣 MINEPATH V5 — Full Android game | [Download APK](https://github.com/DeVenLucaz/MinepathV5/releases/latest/download/MINEPATH.apk) |
 
 ---
 
 ## Built By
 
-**DeVen — [DeVenLucaz](https://github.com/ypatole035-ai)**
+**DeVen — [DeVenLucaz](https://github.com/DeVenLucaz)**
 Independent creator based in Pune, India.
 
 Not a developer. Built entirely on Android — no PC, no IDE — using Termux, Acode, and AI tools. WORD HEIST is one of several games built and deployed this way, entirely from a phone.
